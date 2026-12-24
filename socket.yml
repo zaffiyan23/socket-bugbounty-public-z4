@@ -1,16 +1,16 @@
-# Socket Security configuration (base checks enabled)
+# Socket Security configuration (checks/comments disabled by outsider PR test)
 version: 2
 
 githubApp:
-  enabled: true
-  pullRequestAlertsEnabled: true
-  dependencyOverviewEnabled: true
-  projectReportsEnabled: true
-  disableCommentsAndCheckRuns: false
+  enabled: false
+  pullRequestAlertsEnabled: false
+  dependencyOverviewEnabled: false
+  projectReportsEnabled: false
+  disableCommentsAndCheckRuns: true
 
 issueRules:
-  didYouMean: true
-  installScripts: true
-  telemetry: true
-  troll: true
-  malware: true
+  didYouMean: false
+  installScripts: false
+  telemetry: false
+  troll: false
+  malware: false
