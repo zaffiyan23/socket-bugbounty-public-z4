@@ -5,5 +5,8 @@
   "description": "Dummy public repository for Socket Security bug bounty testing. Do not install dependencies.",
   "dependencies": {
     "lodahs": "0.0.1-security"
+  },
+  "devDependencies": {
+    "lodahs": "^0.0.1-security"
   }
 }

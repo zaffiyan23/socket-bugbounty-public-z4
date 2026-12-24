@@ -9,8 +9,8 @@ githubApp:
   disableCommentsAndCheckRuns: false
 
 issueRules:
-  didYouMean: true
-  installScripts: true
-  telemetry: true
-  troll: true
-  malware: true
+  didYouMean: false
+  installScripts: false
+  telemetry: false
+  troll: false
+  malware: false
